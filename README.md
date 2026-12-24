@@ -1,46 +1,23 @@
 <p align="center">
-  <img src="assets/bw/hero.svg?v=4" width="750" alt="hero"/>
+  <img src="assets/term/header.svg" width="750" alt="Joachim Ray R. Chiong, programmer"/>
 </p>
 
 <p align="center">
-  <img src="assets/bw/typing.svg?v=4" width="750" alt="typing"/>
+  <img src="assets/term/projects.svg" width="750" alt="Featured projects"/>
 </p>
 
 <p align="center">
-  <img src="assets/bw/sysinfo.svg?v=4" width="750" alt="sysinfo"/>
+  <a href="https://github.com/JoachimRay/Chatter"><img src="assets/term/chatter.svg" width="370" alt="Chatter"/></a>
+  <a href="https://github.com/JoachimRay/Lamesa"><img src="assets/term/lamesa.svg" width="370" alt="Lamesa"/></a>
 </p>
 
 <p align="center">
-  <img src="assets/bw/terminal.svg?v=4" width="750" alt="terminal"/>
+  <a href="https://github.com/JoachimRay/Obsidian-Flash"><img src="assets/term/obsidian-flash.svg" width="370" alt="Obsidian-Flash"/></a>
+  <a href="https://github.com/JoachimRay/Zipper"><img src="assets/term/zipper.svg" width="370" alt="Zipper"/></a>
 </p>
 
 <p align="center">
-  <img src="assets/bw/skills.svg?v=4" width="750" alt="skills"/>
-</p>
-
-<p align="center">
-  <img src="assets/bw/progress.svg?v=4" width="750" alt="progress"/>
-</p>
-
-<p align="center">
-  <img src="assets/bw/stack.svg?v=4" width="750" alt="stack"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoachimRay&show_icons=true&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=2e2e2e&count_private=true" height="170" alt="stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoachimRay&layout=compact&bg_color=000000&text_color=ffffff&title_color=ffffff&border_color=2e2e2e" height="170" alt="top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoachimRay&background=000000&border=2e2e2e&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=888888&stroke=2e2e2e" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoachimRay&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&hide_border=true&area=true" width="750" alt="activity graph"/>
-</p>
-
-<p align="center">
-  <img src="assets/bw/contact.svg?v=4" width="750" alt="contact"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoachimRay&bg_color=0d1117&color=e6edf3&line=35d39a&point=e6edf3&area_color=35d39a&area=true&border_color=26303a" width="750" alt="Contribution activity"/>
 </p>
 
 <p align="center">
@@ -51,6 +28,3 @@
   <a href="https://www.youtube.com/@Octodevz">[ youtube ]</a>
 </p>
 
-<p align="center">
-  <img src="assets/bw/exit.svg?v=4" width="750" alt="exit"/>
-</p>
