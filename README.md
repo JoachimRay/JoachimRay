@@ -3,6 +3,22 @@
 </p>
 
 <p align="center">
+  <img src="assets/term/about.svg" width="750" alt="about"/>
+</p>
+
+<p align="center">
+  <img src="assets/term/skills.svg" width="750" alt="skills"/>
+</p>
+
+<p align="center">
+  <img src="assets/term/progress.svg" width="750" alt="progress"/>
+</p>
+
+<p align="center">
+  <img src="assets/term/stack.svg" width="750" alt="stack"/>
+</p>
+
+<p align="center">
   <img src="assets/term/projects.svg" width="750" alt="Featured projects"/>
 </p>
 
@@ -17,7 +33,20 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JoachimRay&show_icons=true&count_private=true&bg_color=0d1117&text_color=e6edf3&title_color=35d39a&icon_color=35d39a&border_color=26303a" height="170" alt="stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoachimRay&layout=compact&bg_color=0d1117&text_color=e6edf3&title_color=35d39a&icon_color=35d39a&border_color=26303a" height="170" alt="top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=JoachimRay&background=0d1117&border=26303a&ring=35d39a&fire=35d39a&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=35d39a&sideLabels=e6edf3&dates=7d8590&stroke=26303a" alt="streak"/>
+</p>
+
+<p align="center">
   <img src="assets/term/activity.svg" width="750" alt="Contribution activity"/>
+</p>
+
+<p align="center">
+  <img src="assets/term/philosophy.svg" width="750" alt="philosophy"/>
 </p>
 
 <p align="center">
