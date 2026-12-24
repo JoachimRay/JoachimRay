@@ -1,0 +1,22 @@
+name: Update activity graph
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['scripts/graph.py', '.github/workflows/activity.yml']
+permissions:
+  contents: write
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/graph.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/term/activity.svg
+          git diff --cached --quiet || (git commit -m "Update activity graph" && git push)

@@ -17,14 +17,14 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoachimRay&bg_color=0d1117&color=e6edf3&line=35d39a&point=e6edf3&area_color=35d39a&area=true&border_color=26303a" width="750" alt="Contribution activity"/>
+  <img src="assets/term/activity.svg" width="750" alt="Contribution activity"/>
 </p>
 
 <p align="center">
-  <a href="mailto:raychiong2006@gmail.com">[ email ]</a>
-  <a href="https://www.linkedin.com/in/joachim-chiong-7374b733a">[ linkedin ]</a>
-  <a href="https://discord.com/users/wakim_212">[ discord ]</a>
-  <a href="https://www.instagram.com/joachimchiong/">[ instagram ]</a>
-  <a href="https://www.youtube.com/@Octodevz">[ youtube ]</a>
+  <a href="mailto:raychiong2006@gmail.com"><img src="assets/term/email.svg" width="130" alt="email"/></a>
+  <a href="https://www.linkedin.com/in/joachim-chiong-7374b733a"><img src="assets/term/linkedin.svg" width="130" alt="linkedin"/></a>
+  <a href="https://discord.com/users/wakim_212"><img src="assets/term/discord.svg" width="130" alt="discord"/></a>
+  <a href="https://www.instagram.com/joachimchiong/"><img src="assets/term/instagram.svg" width="130" alt="instagram"/></a>
+  <a href="https://www.youtube.com/@Octodevz"><img src="assets/term/youtube.svg" width="130" alt="youtube"/></a>
 </p>
 
