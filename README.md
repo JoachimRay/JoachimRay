@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/term/typing.svg" width="750" alt="what I do"/>
+</p>
+
+<p align="center">
   <img src="assets/term/about.svg" width="750" alt="about"/>
 </p>
 
@@ -33,12 +37,15 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoachimRay&show_icons=true&count_private=true&bg_color=0d1117&text_color=e6edf3&title_color=35d39a&icon_color=35d39a&border_color=26303a" height="170" alt="stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoachimRay&layout=compact&bg_color=0d1117&text_color=e6edf3&title_color=35d39a&icon_color=35d39a&border_color=26303a" height="170" alt="top languages"/>
+  <img src="assets/term/stats.svg" width="750" alt="stats"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoachimRay&background=0d1117&border=26303a&ring=35d39a&fire=35d39a&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=35d39a&sideLabels=e6edf3&dates=7d8590&stroke=26303a" alt="streak"/>
+  <img src="assets/term/languages.svg" width="750" alt="languages"/>
+</p>
+
+<p align="center">
+  <img src="assets/term/streak.svg" width="750" alt="streak"/>
 </p>
 
 <p align="center">
@@ -55,5 +62,9 @@
   <a href="https://discord.com/users/wakim_212"><img src="assets/term/discord.svg" width="130" alt="discord"/></a>
   <a href="https://www.instagram.com/joachimchiong/"><img src="assets/term/instagram.svg" width="130" alt="instagram"/></a>
   <a href="https://www.youtube.com/@Octodevz"><img src="assets/term/youtube.svg" width="130" alt="youtube"/></a>
+</p>
+
+<p align="center">
+  <img src="assets/term/exit.svg" width="750" alt="exit"/>
 </p>
 
