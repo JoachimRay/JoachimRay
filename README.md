@@ -27,13 +27,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JoachimRay/Chatter"><img src="assets/term/chatter.svg" width="370" alt="Chatter"/></a>
-  <a href="https://github.com/JoachimRay/Lamesa"><img src="assets/term/lamesa.svg" width="370" alt="Lamesa"/></a>
+  <a href="https://i-record-pi.vercel.app"><img src="assets/term/irecord.svg" width="370" alt="irecord"/></a>
+  <a href="https://boardease-web.vercel.app/login"><img src="assets/term/bordease.svg" width="370" alt="bordease"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/JoachimRay/Obsidian-Flash"><img src="assets/term/obsidian-flash.svg" width="370" alt="Obsidian-Flash"/></a>
-  <a href="https://github.com/JoachimRay/Zipper"><img src="assets/term/zipper.svg" width="370" alt="Zipper"/></a>
+  <a href="https://github.com/well-bluu/hackathon-cw-semicolon"><img src="assets/term/semiflash.svg" width="370" alt="semiflash"/></a>
 </p>
 
 <p align="center">
@@ -57,6 +56,7 @@
 </p>
 
 <p align="center">
+  <a href="https://jcportfolio-virid.vercel.app/"><img src="assets/term/portfolio.svg" width="130" alt="portfolio"/></a>
   <a href="mailto:raychiong2006@gmail.com"><img src="assets/term/email.svg" width="130" alt="email"/></a>
   <a href="https://www.linkedin.com/in/joachim-chiong-7374b733a"><img src="assets/term/linkedin.svg" width="130" alt="linkedin"/></a>
   <a href="https://discord.com/users/wakim_212"><img src="assets/term/discord.svg" width="130" alt="discord"/></a>
